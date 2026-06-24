@@ -22,7 +22,6 @@ Este repositorio contiene la API RESTful y la capa de persistencia de datos para
 Para levantar este servidor localmente y asegurar compatibilidad de dependencias, sigue estos pasos utilizando la terminal de **Anaconda Prompt (Miniconda3)**:
 
 ### 1. Clonar el repositorio e ingresar a la carpeta
-```bash
 git clone <URL_DEL_REPOSITORIO>
 cd vcm-backend-django
 
