@@ -6,6 +6,11 @@ Avanze de backend con django
 Aqui se ve el servidor backend corriendo correctamente:
 
 ![Servidor Corriendo](./img/Levantar%20servidor.jpeg)
+![Añadir materiales](./img/2ev.jpeg)
+![seleccion de zonas](./img/3ev.jpeg)
+![Administracion de usuarios](./img/4ev.jpeg)
+![Agregar usuarios nuevos](./img/5ev.jpeg)
+![Django Rest Framework](./img/evidencias.jpeg)
 
 # VCM Cencosud - Backend API 
 
